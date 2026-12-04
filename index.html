@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Emoji Finder</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body class="page">
+		<header class="header">
+			<h1 class="header__title">Emoji Finder</h1>
+			<p class="header__subtitle">Find emoji by keywords</p>
+
+			<div class="header__search search">
+				<div class="search__wrapper">
+					<input type="text" id="searchInput" class="search__input" placeholder="Start typing to search..." />
+					<button id="clearBtn" class="clear-btn search__clear" aria-label="Очистить поле" title="Очистить">
+						<svg
+							class="clear-btn__icon"
+							viewBox="0 0 24 24"
+							width="20"
+							height="20"
+							stroke="currentColor"
+							stroke-width="2"
+							fill="none"
+							stroke-linecap="round"
+							stroke-linejoin="round">
+							<line x1="18" y1="6" x2="6" y2="18"></line>
+							<line x1="6" y1="6" x2="18" y2="18"></line>
+						</svg>
+					</button>
+				</div>
+			</div>
+		</header>
+
+		<main id="resultsContainer" class="results"></main>
+
+		<template id="emojiCardTemplate">
+			<div class="emoji-card">
+				<div class="emoji-card__icon"></div>
+				<div class="emoji-card__title"></div>
+				<div class="emoji-card__tags"></div>
+			</div>
+		</template>
+
+		<script src="script.js"></script>
+	</body>
+</html>
